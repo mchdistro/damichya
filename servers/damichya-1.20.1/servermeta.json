@@ -1,0 +1,38 @@
+{
+  "$schema": "file:///D:/Coding/Projects/mchlauncher/Distro/damichya/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "name": "다미챠",
+    "description": "Minecraft 1.20.1 (Fabric v0.17.3)",
+    "icon": "https://github.com/mchdistro/damichya/raw/main/server-icon.png",
+    "address": "aassdd889900.kr",
+    "discord": {
+      "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+      "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+      "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+    },
+    "mainServer": true,
+    "autoconnect": true,
+    "javaOptions": {
+      "supported": "=>17",
+      "suggestedMajor": 22,
+      "platformOptions": [
+        {
+          "platform": "win32",
+          "architecture": "x64",
+          "distribution": "TEMURIN"
+        }
+      ],
+      "ram": { "minimum": 8192, "recommended": 8192 }
+    }
+  },
+  "fabric": {
+    "version": "0.17.3"
+  },
+  "untrackedFiles": [
+    {
+      "appliesTo": ["files"],
+      "patterns": ["options.txt", "config/iris.properties"]
+    }
+  ]
+}
