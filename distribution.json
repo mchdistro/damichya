@@ -336,9 +336,9 @@
           "name": "generated.zip",
           "type": "File",
           "artifact": {
-            "size": 1666512,
+            "size": 2435288,
             "url": "https://github.com/mchdistro/damichya/raw/main/servers/damichya-1.20.1/files/resourcepacks/generated.zip",
-            "MD5": "8ebbec622816c8ffbfd61c734b84b204",
+            "MD5": "39d7a5814789150d46e44a28f9a8ca0f",
             "path": "resourcepacks/generated.zip"
           }
         },
